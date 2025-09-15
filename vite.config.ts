@@ -12,9 +12,9 @@ export default defineConfig({
       registerType: "autoUpdate",
       includeAssets: ["favicon.ico", "apple-touch-icon.png", "mask-icon.svg"],
       manifest: {
-        name: "My Awesome PWA",
-        short_name: "PWA",
-        description: "A Vite React PWA!",
+        name: "IFCS - server monitoring",
+        short_name: "ifcs",
+        description: "A server monitoring system for ftp and filemaker servers",
         theme_color: "#ffffff",
         icons: [
           {
